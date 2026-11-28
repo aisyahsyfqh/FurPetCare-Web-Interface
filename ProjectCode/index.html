@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FurPetCare | Home</title>
+
+    <!-- BOOTSTRAP CSS (REQUIRED) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- GLOBAL CSS -->
+    <link rel="stylesheet" href="main.css">
+
+    <!-- INDEX PAGE CSS -->
+    <link rel="stylesheet" href="home.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="top-bar">
+    <div class="logo">
+        <img src="logo.png" alt="FurPetCare Logo">
+        <span>FurPetCare</span>
+    </div>
+
+    <nav class="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="adopt.html">Adopt</a>
+        <a href="veterinary.html">Veterinary</a>
+        <a href="Lostt.html">Lost & Found</a>
+        <a href="shop.html">Shop</a>
+        <a href="services.html">Services</a>
+        <a href="Contact_Us.html">Contact Us</a>
+    </nav>
+</header>
+
+<!-- ================= IMPACT STATISTICS ================= -->
+<section class="impact-section">
+  <div class="impact-container">
+
+    <!-- LEFT SIDE: Text + Stats -->
+    <div class="impact-left">
+      <h2>Building a Better Future for Pets</h2>
+      <p>
+        Every adoption brings joy, every reunion heals hearts. FurPetCare is more than a platform —
+        it’s a community dedicated to giving pets the love, care, and homes they deserve.
+      </p>
+
+      <div class="impact-stats">
+        <div class="stat-card">
+          <h3>1,250+</h3>
+          <p>Happy Pets Adopted</p>
+        </div>
+        <div class="stat-card">
+          <h3>340</h3>
+          <p>Homeless Pets Waiting</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE: Image -->
+    <div class="impact-right">
+      <img src="home.jpeg" alt="Pets cared and loved">
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= FEATURED ANIMALS ================= -->
+<section class="featured">
+    <h2>Featured Animals</h2>
+
+    <div class="featured-container">
+        <div class="animal-card">
+            <div class="animal-image">
+                <img src="dog.jpg" alt="Dog available for adoption">
+            </div>
+            <h3>Bella</h3>
+            <p>3 months cute puppy</p>
+            <button class="adopt-btn">Adopt Now</button>
+        </div>
+
+        <div class="animal-card">
+            <div class="animal-image">
+                <img src="cat.jpg" alt="Cat available for adoption">
+            </div>
+            <h3>Milo</h3>
+            <p>Calm and affectionate cat</p>
+            <button class="adopt-btn">Adopt Now</button>
+        </div>
+
+        <div class="animal-card">
+            <div class="animal-image">
+                <img src="kitten.jpg" alt="Kitten available for adoption">
+            </div>
+            <h3>Luna</h3>
+            <p>Playful kitten</p>
+            <button class="adopt-btn">Adopt Now</button>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <div class="footer-container">
+        <!-- About -->
+        <div class="footer-about">
+            <h3>FurPetCare</h3>
+            <p>Dedicated to your pet’s happiness and well-being, connecting pet lovers with trusted services, 
+			compassionate care, and a supportive community for every stage of your pet’s life.<p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="footer-nav">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="lostt.html">Lost & Found</a></li>
+                <li><a href="adopt.html">Adopt</a></li>
+                <li><a href="Contact_Us.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact & Social -->
+        <div class="footer-contact">
+            <h4>Contact Us</h4>
+            <p>Email: <a href="mailto:furpetcare@gmail.com">furpetcare@gmail.com</a></p>
+            <p>Phone: +60 12-345 6789</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/petshealthamansuria/"><img src="facebook.png" alt="Facebook"></a>
+                <a href="https://www.instagram.com/explore/locations/755103371330069/pets-health-veterinary-clinic-and-surgery/"><img src="instagram.png" alt="Instagram"></a>
+                <a href="https://x.com/GillsVetClinic"><img src="twitter.png" alt="Twitter"></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 FurPetCare. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+  // Cari semua button dengan class adopt-btn
+  const adoptButtons = document.querySelectorAll('.adopt-btn');
+
+  adoptButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      // Redirect ke adopt.html bila klik
+      window.location.href = 'adopt.html';
+    });
+  });
+</script>
+
+</body>
+</html>

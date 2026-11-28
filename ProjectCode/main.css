@@ -1,0 +1,262 @@
+/* ================= BASIC RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7faff;
+    color: #2f3e4e;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* ================= HEADER ================= */
+.top-bar {
+    display: flex;
+    align-items: center;
+    padding: 15px 40px;
+    background: linear-gradient(90deg, #ADD8E6, #ffffff);
+    border-bottom: 2px solid #ADD8E6;
+    box-shadow: 0 4px 12px rgba(25,25,112,0.15);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 18px; /* jarak antara logo dan teks */
+  font-size: 32px; /* besarkan teks sekali kalau nak */
+    font-weight: 700;
+    color: #191970;
+    letter-spacing: 1px;
+}
+
+.logo img {
+  width: 70px;   /* besarkan lebar */
+  height: 70px;  /* besarkan tinggi */
+  object-fit: contain;
+}
+
+
+/* ================= NAV ================= */
+.nav {
+    margin-left: auto;
+}
+
+.nav a {
+    margin-left: 14px;
+    text-decoration: none;
+    color: #191970;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 18px;
+    border-radius: 20px;
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+}
+
+.nav a:hover {
+    background-color: #ADD8E6;
+    color: #191970;
+    box-shadow: 0 4px 10px rgba(25,25,112,0.2);
+}
+
+.nav a.active {
+    background: linear-gradient(135deg, #ADD8E6, #191970);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(25,25,112,0.35);
+}
+
+/* ================= GLOBAL HEADERS ================= */
+h1, h2, h3 {
+    font-weight: 700;
+    color: #191970;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+h4, h5 {
+    font-weight: 600;
+    color: #2f5fa7;
+    margin-bottom: 8px;
+}
+
+/* ================= PARAGRAPH ================= */
+p {
+    font-size: 14.5px;
+    font-weight: 400;
+    color: #445b73;
+    line-height: 1.8;
+}
+
+/* ================= BUTTON ================= */
+button,
+.shop-btn,
+.buy-btn {
+    background: linear-gradient(135deg, #ADD8E6, #191970);
+    color: #ffffff;
+    border: none;
+    padding: 11px 26px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.4px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+button:hover,
+.shop-btn:hover,
+.buy-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(25,25,112,0.35);
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background: linear-gradient(180deg, #ADD8E6, #fdfefe);
+    color: #2f3e4e;
+    padding: 45px 20px 20px;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-about,
+.footer-nav,
+.footer-contact {
+    flex: 1;
+    min-width: 220px;
+}
+
+.footer h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #191970;
+    margin-bottom: 15px;
+}
+
+.footer h4 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #2f5fa7;
+    margin-bottom: 10px;
+}
+
+.footer p,
+.footer li {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #445b73;
+}
+
+.footer-nav ul {
+    list-style: none;
+}
+
+.footer-nav ul li {
+    margin-bottom: 8px;
+}
+
+.footer-nav ul li a {
+    text-decoration: none;
+    color: #191970;
+    transition: color 0.3s;
+}
+
+.footer-nav ul li a:hover {
+    color: #ADD8E6;
+}
+
+/* Social Icons */
+.social-icons {
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    gap: 16px; /* jarak antara icon */
+}
+
+.social-icons a {
+    display: inline-block;
+}
+
+.social-icons img {
+    width: 36px;   /* saiz icon lebih besar */
+    height: 36px;
+    object-fit: contain;
+    opacity: 0.9;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.social-icons img:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 13px;
+    border-top: 1px solid #fdfefe;
+    padding-top: 12px;
+    color: #191970;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+    .top-bar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-about,
+    .footer-nav,
+    .footer-contact {
+        min-width: auto;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+    .top-bar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-about,
+    .footer-nav,
+    .footer-contact {
+        min-width: auto;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+}

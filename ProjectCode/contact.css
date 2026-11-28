@@ -1,0 +1,238 @@
+/* ================= CONTACT US PAGE ================= */
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Section background */
+.contact-section-grey {
+    background-color: #ADD8E6;   /* light blue background */
+    padding: 40px;
+    border-radius: 25px;
+    margin-bottom: 50px;
+    box-shadow: 0 6px 18px rgba(25,25,112,0.15);
+}
+
+/* ================= DYNAMIC LOCATION SECTION ================= */
+
+/* Make row flex so both columns match height */
+.location-flex {
+    display: flex;
+    align-items: stretch;
+}
+
+/* Ensure columns stretch fully */
+.location-flex > div {
+    display: flex;
+}
+
+/* Map container fills available height */
+.map-flex {
+    flex: 1;
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 2px solid #ADD8E6;
+}
+
+/* Map iframe fills container height */
+.map-flex iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Text styling */
+.location-text {
+    padding: 20px;
+}
+
+.location-text h6 {
+    font-weight: bold;
+    color: #191970;   /* midnight blue */
+    margin-bottom: 15px;
+}
+
+.location-text p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+    color: #2f3e4e;
+}
+
+/* Mobile fallback */
+@media (max-width: 768px) {
+    .location-flex {
+        flex-direction: column;
+    }
+}
+
+
+/* CONTACT SECTION IMAGE + TEXT SIDE-BY-SIDE */
+.contact-row {
+    display: flex;
+    align-items: stretch;
+    gap: 30px;
+}
+
+/* IMAGE BOX */
+.image-box {
+    flex: 0 0 260px;
+    border-radius: 20px;
+    border: 2px solid #ADD8E6;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* IMAGE */
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* TEXT */
+.image-text {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    font-size: clamp(14px, 1.4vw, 18px);
+    line-height: 1.6;
+    color: #191970;
+}
+
+
+/* RESPONSIVE: small screens stack */
+@media (max-width: 768px) {
+    .contact-row {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .image-box {
+        max-width: 200px;
+        max-height: 200px;
+    }
+    .image-text {
+        font-size: clamp(14px, 3vw, 18px);
+    }
+}
+
+
+/* CONTACT INFO */
+.contact-info p {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #2f3e4e;
+}
+
+.icon {
+    font-size: 22px;
+    margin-right: 12px;
+    color: #191970;
+}
+
+/* DIVIDER */
+.divider {
+    border-left: 2px dashed #191970;
+}
+
+/* FORM */
+.contact-form {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 6px 18px rgba(25,25,112,0.1);
+}
+
+.contact-form h5 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #191970;
+}
+
+.contact-form input {
+    border-radius: 20px;
+    border: 2px dashed #ADD8E6;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+/* Input focus effect */
+.contact-form input:focus {
+    outline: none;
+    border-color: #191970;
+    box-shadow: 0 0 6px rgba(25,25,112,0.3);
+}
+
+.contact-form button {
+    background: linear-gradient(135deg, #ADD8E6, #191970);
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 100%;
+}
+
+.contact-form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(25,25,112,0.35);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .divider {
+        display: none;
+    }
+}
+
+/* ================= LOCATION LIST ================= */
+
+.location-list {
+    padding-left: 20px;
+    max-height: 360px;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+.location-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+.location-list li {
+    background-color: #ffffff;
+    border: 2px solid #ADD8E6;
+    border-radius: 15px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+    box-shadow: 0 4px 12px rgba(25,25,112,0.1);
+}
+
+.location-list strong {
+    color: #191970;
+    font-size: 16px;
+}
+
+/* Scrollbar styling */
+.location-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.location-list::-webkit-scrollbar-thumb {
+    background-color: #ADD8E6;
+    border-radius: 10px;
+}
+
+.location-list::-webkit-scrollbar-thumb:hover {
+    background-color: #191970;
+}
